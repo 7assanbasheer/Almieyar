@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="مؤسسة المعيار العقارية - اكتشف عقارك المثالي معنا. بيع، شراء، وتأجير العقارات.">
+    <title>مؤسسة المعيار العقارية | Almieyar Real Estate</title>
+    
+    <!-- Google Fonts: Cairo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar" id="scroll-bar"></div>
+    </div>
+
+    <!-- 1. Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#hero" class="logo">
+                <img src="logo.png" alt="شعار مؤسسة المعيار العقارية" class="logo-img">
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="#hero" class="active hover-underline">الرئيسية</a></li>
+                <li><a href="#about" class="hover-underline">من نحن</a></li>
+                <li><a href="#services" class="hover-underline">خدماتنا</a></li>
+                <li><a href="#consulting" class="hover-underline">الاستشارات</a></li>
+                <li><a href="#contact" class="hover-underline">تواصل معنا</a></li>
+            </ul>
+            
+            <div class="mobile-toggle" id="mobile-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. Hero Section -->
+    <header id="hero" class="hero">
+        <div class="hero-skyline"></div>
+        
+        <!-- Floating Particles Background -->
+        <div class="particles">
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+        </div>
+
+        <div class="container hero-content tilt-element">
+            <h1 class="fade-up">اكتشف عقارك المثالي <span>معنا.</span></h1>
+            <p class="fade-up delay-1">نرتقي بمعايير السوق العقاري الكويتي، لنقدم لك حلولاً متكاملة تجمع بين الثقة، الخبرة، والاحترافية العالية.</p>
+            <div class="hero-buttons fade-up delay-2">
+                <a href="#services" class="btn btn-primary sweep-to-right">تصفح العقارات <i class="fas fa-arrow-left"></i></a>
+                <a href="#contact" class="btn btn-secondary pulse-btn">احجز استشارتك المجانية</a>
+            </div>
+        </div>
+        
+        <!-- Scroll indicator -->
+        <div class="scroll-down fade-up delay-3">
+            <a href="#about">
+                <span>اكتشف المزيد</span>
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </div>
+    </header>
+
+    <!-- 3. About Us -->
+    <section id="about" class="about section-padding">
+        <div class="container about-container">
+            <div class="about-text fade-in-right">
+                <h2 class="section-title">مؤسسة المعيار العقارية.. <span>شريكك الموثوق.</span></h2>
+                <div class="about-desc">
+                    <p>نؤمن بأن الاستثمار العقاري الناجح يبدأ من الثقة. نحن مؤسسة كويتية رائدة ومختصة في تقديم حلول عقارية متكاملة تلبي تطلعات الأفراد والمستثمرين.</p>
+                    <p>نرافق عملاءنا في كل خطوة من رحلتهم العقارية—بدءاً من البحث والاختيار، وصولاً إلى إتمام عمليات البيع، الشراء، أو التأجير بكل سهولة وشفافية.</p>
+                </div>
+                <ul class="feature-list">
+                    <li><i class="fas fa-check-circle"></i> شفافية ومصداقية تامة</li>
+                    <li><i class="fas fa-check-circle"></i> فريق عمل محترف ذو خبرة</li>
+                    <li><i class="fas fa-check-circle"></i> حلول عقارية مبتكرة</li>
+                </ul>
+            </div>
+            <div class="about-image fade-in-left tilt-element">
+                <div class="image-wrapper">
+                    <img src="calculator.png" alt="الاستثمار العقاري" class="img-fluid blend-img">
+                    <div class="floating-badge">
+                        <i class="fas fa-award"></i>
+                        <span>أفضل مؤسسة عقارية</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="stats-section bg-light section-padding">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item fade-up">
+                    <i class="fas fa-home stat-icon"></i>
+                    <h3 class="counter" data-target="1500">0</h3>
+                    <p>عقار مباع</p>
+                </div>
+                <div class="stat-item fade-up delay-1">
+                    <i class="fas fa-users stat-icon"></i>
+                    <h3 class="counter" data-target="3200">0</h3>
+                    <p>عميل سعيد</p>
+                </div>
+                <div class="stat-item fade-up delay-2">
+                    <i class="fas fa-briefcase stat-icon"></i>
+                    <h3 class="counter" data-target="12">0</h3>
+                    <p>سنوات خبرة</p>
+                </div>
+                <div class="stat-item fade-up delay-3">
+                    <i class="fas fa-chart-pie stat-icon"></i>
+                    <h3 class="counter" data-target="45">0</h3>
+                    <p>مشروع ضخم</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Our Services -->
+    <section id="services" class="services section-padding">
+        <div class="container">
+            <div class="section-header text-center fade-up">
+                <h2 class="section-title">دليلك لاتخاذ <span>القرار الصحيح</span></h2>
+                <p class="section-subtitle">نلبي كافة الاحتياجات العقارية في القطاعات: السكنية، الاستثمارية، التجارية، الطبية، والصناعية من خلال باقة متكاملة من الخدمات:</p>
+            </div>
+            
+            <div class="cards-grid">
+                <!-- Card 1 -->
+                <div class="service-card tilt-element fade-up delay-1">
+                    <div class="card-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>البيع والشراء والتأجير</h3>
+                    <p>إدارة صفقات العقارات بمختلف أنواعها، لتشمل: الفلل السكنية، المكاتب التجارية، المحلات، والمستودعات بكل موثوقية.</p>
+                    <a href="#contact" class="read-more">اطلب الخدمة <i class="fas fa-arrow-left"></i></a>
+                </div>
+                
+                <!-- Card 2 -->
+                <div class="service-card tilt-element fade-up delay-2" id="consulting">
+                    <div class="card-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>الاستشارات العقارية</h3>
+                    <p>تحليل دقيق للسوق العقاري، تقييم أفضل البدائل المتاحة، وتقديم توصيات مدروسة تضمن لك تحقيق أفضل العوائد الاستثمارية.</p>
+                    <a href="#contact" class="read-more">اطلب الاستشارة <i class="fas fa-arrow-left"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Call to Action -->
+    <section id="contact" class="cta section-padding">
+        <div class="container cta-container fade-up tilt-element">
+            <div class="cta-content">
+                <h2>مستعدون لتقديم <span>المشورة؟</span></h2>
+                <p>يسعدنا الإجابة على جميع استفساراتكم. نحن هنا لمساعدتك في كل ما يتعلق بالبيع، الشراء، التأجير، والاستثمار العقاري.</p>
+                <a href="https://wa.me/96555526800" target="_blank" class="btn btn-whatsapp pulse-btn">
+                    <i class="fab fa-whatsapp"></i> تواصل معنا الآن عبر واتساب
+                </a>
+            </div>
+            <div class="cta-image">
+                <img src="blueprint.png" alt="استشارات عقارية" class="img-fluid blend-img float-anim">
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Footer -->
+    <footer class="footer">
+        <div class="footer-map-bg"></div>
+        <div class="container footer-content">
+            <div class="footer-logo tilt-element">
+                <img src="logo.png" alt="شعار مؤسسة المعيار العقارية">
+            </div>
+            
+            <div class="footer-info">
+                <div class="info-item fade-up">
+                    <div class="icon-box"><i class="fas fa-map-marker-alt"></i></div>
+                    <span>مدينة الكويت | شرق | شارع مبارك الكبير | قطعة ٦ | قسيمة ٤٩ | الدور ١٢ | مكتب ١</span>
+                </div>
+                <div class="info-item fade-up delay-1" dir="ltr">
+                    <div class="icon-box"><i class="fas fa-phone-alt"></i></div>
+                    <span>55526800</span>
+                </div>
+                <div class="info-item fade-up delay-2">
+                    <div class="icon-box"><i class="fas fa-envelope"></i></div>
+                    <span>Info@Almieyarre.com</span>
+                </div>
+                <div class="info-item fade-up delay-3">
+                    <div class="icon-box"><i class="fas fa-globe"></i></div>
+                    <span>Almieyarre.com</span>
+                </div>
+            </div>
+            
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>2026 &copy; جميع الحقوق محفوظة لمؤسسة المعيار العقارية. تم التصميم باحترافية.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
